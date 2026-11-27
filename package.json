@@ -1,0 +1,32 @@
+{
+  "name": "synapse-voice",
+  "version": "1.0.0",
+  "description": "Zero-dependency local & BYOK multilingual AI character voice chat (Korean, Japanese, English, Chinese, Thai) with 3-tier language matrix and Edge/Cloud TTS.",
+  "bin": {
+    "synapse-voice": "./bin/cli.js"
+  },
+  "files": [
+    "bin/cli.js",
+    "index.html",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node ./bin/cli.js",
+    "test": "node ./bin/cli.js --check"
+  },
+  "keywords": [
+    "ai-chat",
+    "character-chat",
+    "tts",
+    "voice",
+    "multilingual",
+    "byok",
+    "japanese",
+    "english"
+  ],
+  "license": "CC-BY-NC-4.0",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
